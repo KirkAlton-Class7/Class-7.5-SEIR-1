@@ -1,0 +1,26 @@
+# Confirm your intended tenant with az account show before use.
+tenant_id = "00000000-0000-4000-8000-000000000001"
+gate      = 4
+
+# Both accounts are managed from Gate 4. Override for another verified domain.
+# operator_upn   = "chewbacca@kirkdevsecops.com"
+# scim_probe_upn = "scimtest@kirkdevsecops.com"
+# Supply TF_VAR_operator_initial_password and TF_VAR_scim_probe_initial_password
+# from the secret manager in your shell. Keep password values out of this file.
+
+# Enable when pre-existing lab groups are imported before their gates.
+prestage_groups = false
+
+# Gate 5: copy the actual entity ID and ACS from AWS service-provider metadata.
+# Include all currently required Web reply URLs for this dedicated lab app.
+# saml = {
+#   entity_id  = "REPLACE_WITH_SP_ENTITY_ID"
+#   reply_urls = ["https://example.invalid/replace-with-real-aws-acs"]
+# }
+
+# Gate 6: confirm the template ID for this app and use the issued AWS endpoint.
+# scim_template_id = "aWSSingleSignon"
+# scim_credentials = {
+#   endpoint = "https://scim.us-east-1.amazonaws.com/REPLACE/scim/v2"
+#   revision = 1
+# }

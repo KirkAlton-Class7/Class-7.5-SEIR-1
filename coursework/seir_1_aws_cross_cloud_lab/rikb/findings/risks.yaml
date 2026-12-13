@@ -1,0 +1,3 @@
+items:
+  - Historical workload state versions can contain the directory password.
+  - Previously exported SAML metadata belongs to the retired app.

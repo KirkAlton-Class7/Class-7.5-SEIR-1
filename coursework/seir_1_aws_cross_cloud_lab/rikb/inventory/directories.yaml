@@ -1,0 +1,8 @@
+directories:
+  - terraform
+  - gates
+  - .agents/skills
+  - rikb
+  - terraform-entra
+  - terraform-foundation
+  - deployments/us-west-2

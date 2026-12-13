@@ -1,6 +1,8 @@
 # SEIR-1
 Systems Engineering & Identity Responsibility (SEIR-I)
 
+**Kirk’s coursework:** [weekly submissions and completed cross-cloud labs](coursework/README.md) · [standalone exercise variants and import record](coursework/IMPORTS.md) · [branch RIKB](rikb/README.md)
+
 A 1.5-Year Applied Program in Cloud Infrastructure, Identity, and Federated Trust
 
 Infrastructure decides what can exist.
