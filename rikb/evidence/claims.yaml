@@ -1,0 +1,129 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-002
+    statement: Terraform output declarations is tracked at coursework/week-8/terraform/outputs.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-003
+    statement: Terraform input declarations is tracked at coursework/week-5/terraform/variables.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-004
+    statement: Terraform configuration is tracked at weekly_lessons/weekc/terraform/lab4_modules/main.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-005
+    evidence_ids:
+      - EVID-005
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-005
+    statement: Python requirements is tracked at sso/lab1/python/requirements.txt.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-006
+    evidence_ids:
+      - EVID-006
+    verification_ids:
+      - VERIF-005
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-006
+    statement: Subproject README is tracked at sso/readme.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-007
+    evidence_ids:
+      - EVID-007
+    verification_ids:
+      - VERIF-006
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-007
+    statement: Subproject README is tracked at azure/readme.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-008
+    evidence_ids:
+      - EVID-008
+    verification_ids:
+      - VERIF-007
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-008
+    statement: The source revision contains 1307 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-008
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+  - id: CLAIM-009
+    statement: The README introduction mentions identity, infrastructure, Google Cloud,
+      Azure, automation, networking.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-009
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:23:16Z'
+      valid_for_source_commit: 16576813122c4cecea40774b238bd6fe0d497368

@@ -1,0 +1,56 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: a29dfeff285b8872bc6384615ddd0cebc7fc4225
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-003
+    repo_relative_path: coursework/week-8/terraform/outputs.tf
+    git_blob: 4aff512a08229eb7ed64bf948069f27f56ecf080
+  - id: SRC-004
+    type: infrastructure
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-004
+    repo_relative_path: coursework/week-5/terraform/variables.tf
+    git_blob: 8f8491c6feaf5ed8a708b7c1990806d6d515f633
+  - id: SRC-005
+    type: infrastructure
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-005
+    repo_relative_path: weekly_lessons/weekc/terraform/lab4_modules/main.tf
+    git_blob: 9986428aef7c187e893e40d85eab8d35cb583b6c
+  - id: SRC-006
+    type: manifest
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-006
+    repo_relative_path: sso/lab1/python/requirements.txt
+    git_blob: cc082a72f3c288a02e8bb6430e152056fb53ee8a
+  - id: SRC-007
+    type: subproject_docs
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-007
+    repo_relative_path: sso/readme.md
+    git_blob: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  - id: SRC-008
+    type: subproject_docs
+    version_or_commit: 16576813122c4cecea40774b238bd6fe0d497368
+    related_evidence:
+      - EVID-008
+    repo_relative_path: azure/readme.md
+    git_blob: 9f409455d710cd191ce17ce9c2922fa63bbb817a

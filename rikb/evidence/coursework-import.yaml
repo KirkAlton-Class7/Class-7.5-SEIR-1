@@ -1,0 +1,41 @@
+---
+schema: seir-coursework-import.v1
+source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+guide:
+  repo_relative_path: coursework/IMPORTS.md
+  sha256: 5116f86902f93eab47cff7608d7aa42bc2bf2259bc4d21123d500a1da57bd2fc
+branch_history:
+  previous_working_branch_tip: fa73358e896318405fbc59b701c7f68e69240a8f
+  merged_fork_main: 6c8dfc183a1ea3e8c58e9f0823b7c1f06aa59a61
+  merge_commit: cd329f5c47c5595693ca48d51348c8b68a4b9021
+imports:
+- repository: KirkAlton-Class7/Class-7.5-SEIR-Homework
+  commit: 9ee8cb29ed3224ed06e21f82d19f6c9f1b2f7e7a
+  tree: acd983221a66c0287d277b492f736ffb118eb498
+  repo_relative_path: coursework
+  source_files: 865
+  matching_blobs: 859
+- repository: KirkAlton-Class7/TheoU_7.5_BaM_weekB
+  commit: 87a300b49bb76b0fe694b17aa707db61cf7bc96f
+  tree: 3ce4df0f4270f9584eb813b2bd5c0299f34d5719
+  repo_relative_path: coursework/standalone-variants/week-b-bam
+  source_files: 5
+  matching_blobs: 4
+- repository: KirkAlton-Class7/week-7-static-website
+  commit: 4b3fe7c2bf6cd7e7ff6b7ab14edabcdac7cc8f43
+  tree: 1963105a1d3d3d89fea061f869c42846d7c131c7
+  repo_relative_path: coursework/standalone-variants/week-7-static-website
+  source_files: 20
+  matching_blobs: 20
+lab_indexes:
+- repo_relative_path: coursework/seir_1_aws_cross_cloud_lab/rikb/index.yaml
+  sha256: b10da74a48041e6c713293f73cc0d273cbad88f6bf0cc44e990bde549ab15e86
+- repo_relative_path: coursework/seir_1_cross_cloud_iam_lab/rikb/index.yaml
+  sha256: a1707b7019bd9fc18f4609f7b152b5ddbb4100f8f7f813d5d1b6ec68fe6d855b
+verification:
+  source_paths: 890
+  same_git_mode: 890
+  same_git_blob: 883
+  navigation_edits: 6
+  portable_asset_manifest_edits: 1
+  infrastructure_deployment: not performed

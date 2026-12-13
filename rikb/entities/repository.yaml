@@ -1,0 +1,30 @@
+---
+id: REPO-001
+type: repository
+name: Class-7.5-SEIR-1
+purpose: The README introduction mentions identity, infrastructure, Google Cloud, Azure,
+  automation, networking.
+repository_type:
+  - infrastructure as code
+  - package-based project
+languages_by_file_extension:
+  Terraform: 174
+  Markdown: 120
+  Shell: 40
+  Python: 16
+  HTML: 4
+source_commit: 16576813122c4cecea40774b238bd6fe0d497368
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+  - EVID-008
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
